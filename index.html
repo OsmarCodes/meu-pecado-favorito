@@ -20,7 +20,7 @@ img{display:block;max-width:100%}.hero{width:min(1120px,calc(100% - 44px));margi
 .hero h1{color:var(--ink);font-size:clamp(54px,9vw,100px);font-weight:500;line-height:.92;letter-spacing:-.035em;margin:22px 0 20px}
 .hero h1 span{display:block;color:var(--wine);font-style:italic}.hero-description{max-width:560px;margin:0 auto;color:var(--muted);font-size:13px;line-height:2}
 .hero-image-wrap{width:min(960px,100%);margin:48px auto 0;padding:10px;background:rgba(255,255,255,.7);border:1px solid var(--line);box-shadow:var(--shadow)}
-.hero-image{width:100%;height:clamp(230px,43vw,510px);object-fit:cover;object-position:center;filter:saturate(.88)}
+.hero-image{width:100%;height:auto;max-height:none;object-fit:contain;object-position:center;filter:none}
 .hero-image-caption{padding:12px 8px 5px;color:var(--muted);font-family:'Cormorant Garamond',Georgia,serif;font-size:18px;font-style:italic}
 .hero-actions{margin-top:28px}.primary-link,button{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:14px 24px;border:1px solid var(--wine);background:var(--wine);color:#fff;text-decoration:none;font-family:Montserrat,sans-serif;font-size:10px;font-weight:500;text-transform:uppercase;letter-spacing:.16em;transition:transform .25s ease,background .25s ease,box-shadow .25s ease;cursor:pointer}
 .primary-link:hover,button:hover{background:#603744;transform:translateY(-2px);box-shadow:0 10px 25px rgba(96,55,68,.18)}
@@ -51,7 +51,7 @@ footer{padding:30px 20px 38px;border-top:1px solid var(--line);color:#8a7771;tex
 .reveal{opacity:0;transform:translateY(24px);transition:opacity .85s ease,transform .85s ease}.reveal.visible{opacity:1;transform:translateY(0)}
 @keyframes fadeUp{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:translateY(0)}}
 @keyframes falling{to{transform:translateY(110vh) rotate(450deg);opacity:0}}
-@media(max-width:600px){.hero{width:calc(100% - 30px);padding-top:55px}.hero-image-wrap{margin-top:32px;padding:6px}.hero-image{height:260px}.section{padding:68px 0}.portrait-section{padding:38px 18px}.letter-card{padding:35px 22px}.letter{font-size:18px;line-height:1.85}.promise-item{gap:12px}.final{padding:52px 20px}.secret{padding:24px 19px;font-size:23px}}
+@media(max-width:600px){.hero{width:calc(100% - 30px);padding-top:55px}.hero-image-wrap{margin-top:32px;padding:6px}.hero-image{height:auto}.section{padding:68px 0}.portrait-section{padding:38px 18px}.letter-card{padding:35px 22px}.letter{font-size:18px;line-height:1.85}.promise-item{gap:12px}.final{padding:52px 20px}.secret{padding:24px 19px;font-size:23px}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
 </style>
 </head>
@@ -61,7 +61,7 @@ footer{padding:30px 20px 38px;border-top:1px solid var(--line);color:#8a7771;tex
 <h1>Meu Pecado <span>Favorito.</span></h1>
 <p class="hero-description">Há sentimentos que não cabem numa simples conversa. Há palavras que merecem ser escritas com calma. E há pessoas que continuam a ser importantes, mesmo quando os dias ficam difíceis.</p>
 <figure class="hero-image-wrap">
-<img class="hero-image" src="assets/img/capa.png" alt="Fotografia de capa que acompanha esta carta">
+<img class="hero-image" src="assets/img/capa_eunice_alta_resolucao.png" alt="Capa de Osmar para Eunice com corações vermelhos" loading="eager" decoding="async">
 <figcaption class="hero-image-caption">Algumas memórias merecem um lugar especial.</figcaption>
 </figure>
 <div class="hero-actions"><a href="#carta" class="primary-link">Ler a carta</a></div>
